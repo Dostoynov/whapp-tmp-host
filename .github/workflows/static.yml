@@ -24,3 +24,19 @@ jobs:
           path: site/
       - uses: actions/deploy-pages@v5
         id: deployment
+
+  indexnow:
+    needs: deploy
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Notify changed or removed canonical pages
+        env:
+          PREVIOUS: ${{ github.event.before }}
+        run: python3 .github/scripts/indexnow.py --before "$PREVIOUS" --send

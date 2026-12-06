@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://texttothem.com/</loc></url>
   <url><loc>https://texttothem.com/en/whatsapp/</loc></url>
-  <url><loc>https://texttothem.com/en/telegram/</loc></url>
   <url><loc>https://texttothem.com/ru/whatsapp/</loc></url>
+  <url><loc>https://texttothem.com/hi/whatsapp/</loc></url>
+  <url><loc>https://texttothem.com/en/telegram/</loc></url>
   <url><loc>https://texttothem.com/ru/telegram/</loc></url>
 </urlset>
